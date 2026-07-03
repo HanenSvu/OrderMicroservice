@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OrderMicroservice.API/OrderMicroservice.API.csproj" />
+  <Project Path="OrderMicroservice.Application/OrderMicroservice.Application.csproj" />
+  <Project Path="OrderMicroservice.Domain/OrderMicroservice.Domain.csproj" />
+  <Project Path="OrderMicroservice.Infrastructure/OrderMicroservice.Infrastructure.csproj" />
+</Solution>

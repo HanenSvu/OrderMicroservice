@@ -1,0 +1,15 @@
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\bin\Debug\net8.0\OrderMicroservice.Application.deps.json
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\bin\Debug\net8.0\OrderMicroservice.Application.dll
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\bin\Debug\net8.0\OrderMicroservice.Application.pdb
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\bin\Debug\net8.0\OrderMicroservice.Domain.dll
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\bin\Debug\net8.0\OrderMicroservice.Domain.pdb
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\obj\Debug\net8.0\OrderMicroservice.Application.csproj.AssemblyReference.cache
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\obj\Debug\net8.0\OrderMicroservice.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\obj\Debug\net8.0\OrderMicroservice.Application.AssemblyInfoInputs.cache
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\obj\Debug\net8.0\OrderMicroservice.Application.AssemblyInfo.cs
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\obj\Debug\net8.0\OrderMicroservice.Application.csproj.CoreCompileInputs.cache
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\obj\Debug\net8.0\OrderMic.2C979FFE.Up2Date
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\obj\Debug\net8.0\OrderMicroservice.Application.dll
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\obj\Debug\net8.0\refint\OrderMicroservice.Application.dll
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\obj\Debug\net8.0\OrderMicroservice.Application.pdb
+C:\Users\BALKIS\OrderMicroservice\OrderMicroservice.Application\obj\Debug\net8.0\ref\OrderMicroservice.Application.dll
